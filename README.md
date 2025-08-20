@@ -1,16 +1,49 @@
-# nutrivo
+# 🥗 Nutrivo
 
-A new Flutter project.
+**Nutrivo** is a fitness and nutrition tracking app built with **Flutter**.  
+It helps users manage their health goals by tracking physical details, body fat, and personal fitness objectives such as weight gain, weight loss, or maintenance.  
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Features
+- 👤 User profile setup (age, height, weight, gender, body fat %)  
+- 🎯 Goal selection: weight gain, weight loss, or maintenance  
+- 📊 Personalized health recommendations  
+- 🖼️ Visual body fat selection (male & female images)  
+- 📱 Smooth UI with gradient screens and Cupertino pickers  
+- 🔄 Metric & Imperial unit support  
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 📸 Screenshots
+*(Add your app screenshots here when available)*  
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 🛠️ Tech Stack
+- **Framework:** Flutter  
+- **Language:** Dart  
+- **UI:** Cupertino & Material widgets  
+- **State Management:** setState (basic), can be extended to Provider/Bloc  
+
+---
+
+## 📦 Getting Started
+
+### Prerequisites
+- Install [Flutter](https://docs.flutter.dev/get-started/install)  
+- Install Android Studio / VS Code with Flutter plugin  
+
+### Run Locally
+```bash
+# Clone the repository
+git clone https://github.com/Aashwalayan/nutrivo.git
+
+# Go into the project directory
+cd nutrivo
+
+# Get dependencies
+flutter pub get
+
+# Run the app
+flutter run
