@@ -15,11 +15,6 @@ It helps users manage their health goals by tracking physical details, body fat,
 
 ---
 
-## 📸 Screenshots
-*(Add your app screenshots here when available)*  
-
----
-
 ## 🛠️ Tech Stack
 - **Framework:** Flutter  
 - **Language:** Dart  
